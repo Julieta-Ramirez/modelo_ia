@@ -1,0 +1,5 @@
+id_estudiante,horario_entrada,origen,destino_campus,ruta_sugerida
+10045,07:00,Centro_Puebla,Univ_Politecnica_Metropolitana_Puebla,Ruta_1_Directa
+10046,07:00,Cholula,Univ_Politecnica_Metropolitana_Puebla,Ruta_3_Periferico
+10047,09:00,Amalucan,Univ_Politecnica_Metropolitana_Puebla,Ruta_2_Interior
+10048,11:00,Sur_Puebla,Univ_Politecnica_Metropolitana_Puebla,Ruta_4_Valsequillo
